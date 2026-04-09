@@ -1,0 +1,13 @@
+separator2\stm32l0xx_ll_utils.o: ../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_ll_utils.c
+separator2\stm32l0xx_ll_utils.o: ../Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_ll_rcc.h
+separator2\stm32l0xx_ll_utils.o: ../Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l0xx.h
+separator2\stm32l0xx_ll_utils.o: ../Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l011xx.h
+separator2\stm32l0xx_ll_utils.o: ../Drivers/CMSIS/Include/core_cm0plus.h
+separator2\stm32l0xx_ll_utils.o: C:\Keil_v5\ARM\ARM_Compiler_5.06u6\Bin\..\include\stdint.h
+separator2\stm32l0xx_ll_utils.o: ../Drivers/CMSIS/Include/cmsis_version.h
+separator2\stm32l0xx_ll_utils.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+separator2\stm32l0xx_ll_utils.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+separator2\stm32l0xx_ll_utils.o: ../Drivers/CMSIS/Device/ST/STM32L0xx/Include/system_stm32l0xx.h
+separator2\stm32l0xx_ll_utils.o: ../Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_ll_utils.h
+separator2\stm32l0xx_ll_utils.o: ../Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_ll_system.h
+separator2\stm32l0xx_ll_utils.o: ../Drivers/STM32L0xx_HAL_Driver/Inc/stm32l0xx_ll_pwr.h
