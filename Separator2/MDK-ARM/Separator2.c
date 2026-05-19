@@ -114,22 +114,27 @@ void separator2_main(void){
 			break;
 //		case ST_WAIT_LOW_DISCONNECT:
 		case 3:
-			//cell?
-			if(mainbat<DISCON_TH){
+			if(subbat<MAINSW_OFF_V){		//+++260519
 				mainbatDiconnect();
 				SMQ=ST_DISCONNECTED;
-				break;
-			}
-			//mainbat recovered?
-			if(mainbat>LOWBAT_TH){
-				SMQ=ST_CONNECTED;
-				break;
-			}
-			//low bat continue countup
-			g_timer++;
-			if(g_timer >= DEBOUCE_LOW_VOLT){
-				mainbatDiconnect();
-				SMQ=ST_DISCONNECTED;
+			}else{
+				//cell?
+				if(mainbat<DISCON_TH){
+					mainbatDiconnect();
+					SMQ=ST_DISCONNECTED;
+					break;
+				}
+				//mainbat recovered?
+				if(mainbat>LOWBAT_TH){
+					SMQ=ST_CONNECTED;
+					break;
+				}
+				//low bat continue countup
+				g_timer++;
+				if(g_timer >= DEBOUCE_LOW_VOLT){
+					mainbatDiconnect();
+					SMQ=ST_DISCONNECTED;
+				}
 			}
 			break;
 		default:
